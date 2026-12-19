@@ -1,0 +1,23 @@
+# UTN-MCP
+
+> Servidor MCP no oficial de la UTN (Universidad Tecnológica Nacional, Argentina): un agente de IA lee el aula virtual (Moodle) de un alumno y, en las regionales que lo soportan, su autogestión (Sysacad).
+
+- Repositorio mantenido: https://github.com/nialvape/utn-mcp
+- Este fork agrega: publicar TPs en GitHub (`aula_tp_to_github`) y las tools del plan de estudios (`plan_*`).
+- Documentación: https://utnmcp.com.ar/docs
+- llms.txt del proyecto: https://utnmcp.com.ar/llms.txt
+- Paquete: https://www.npmjs.com/package/utn-mcp (`npx -y utn-mcp`)
+- Lenguaje: TypeScript, Node.js 20 o superior (modo HTTP: 22.13 o superior). STDIO local o HTTP con OAuth.
+- Licencia: ISC
+
+## Qué puede hacer
+
+- `aula_*`: cursos, navegación, archivos, notas, foros, entregas, mensajes, calendario, compilado de estudio y TPs a GitHub.
+- `autogestion_*` (conector opcional, solo lectura): estado académico, materias en curso, finales, correlatividades y certificados.
+- `plan_*` (solo modo local): plan de estudios y qué materias bloquea recursar.
+
+## Límites
+
+- No es oficial: entra con las credenciales del propio alumno.
+- La autogestión es de solo lectura; lo que escribe en el aula pide confirmación antes.
+- Regionales probadas: FRBA, FRC, FRRE y FRT.

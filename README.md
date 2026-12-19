@@ -1,6 +1,8 @@
 # UTN-MCP — El puente entre tu agente y los sistemas de la Universidad.
 Este es el Model Context Protocol server NO OFICIAL de la UTN. Con él podés pedirle a tu agente de preferencia (Claude, ChatGPT, etc.) que busque información y lea los apuntes del aula virtual y, con tu confirmación, que publique en los foros o entregue tareas. Corre en tu computadora o como servidor HTTP con OAuth, para usarlo desde cualquier lado.
 
+> **In English:** UTN-MCP is an unofficial [Model Context Protocol](https://modelcontextprotocol.io) server for the [Universidad Tecnológica Nacional](https://www.utn.edu.ar) (UTN, Argentina). It connects an AI agent (Claude, ChatGPT, Codex, Gemini CLI, Cursor, VS Code) to a student's Moodle campus (*aula virtual*) and, in supported regionals, the Sysacad student portal (*autogestión*): courses, files, grades, forums, assignment submissions, study packs, academic status, exam history, prerequisites and downloadable certificates. The student portal is read-only, and every write action asks for confirmation first. Install with `npx -y utn-mcp login`, then add `npx -y utn-mcp` to your client; docs at [utnmcp.com.ar/docs](https://utnmcp.com.ar/docs).
+
 ## Qué podés pedirle
 - *"¿Cuándo es el recuperatorio del primer parcial de Álgebra?"*
 - *"¿Qué avisó la profesora de Física esta semana?"*
